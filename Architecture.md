@@ -21,17 +21,17 @@ Following is the Use Case Diagram of the application.
 
 soon...
 
-## Logical View
+## 3. Logical View
 
 soon...
 
-## 3. Class Diagram
+## 4. Class Diagram
 
 ![Class Diagram](http://i.imgur.com/mTnXybo.jpg)
 
 The red areas are the purposed hot spots of the framework and the blue ones are the freeze spots. This is an embrionary view of the framework, the entry point is the characterDirector, but the hotspots can be changed to fit the user`s choice.
 
-## 4. Implementation Vision
+## 5. Implementation Vision
 
 soon...
 

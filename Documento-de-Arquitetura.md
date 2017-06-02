@@ -2,12 +2,8 @@
 
 Version | Author | Modification | Modification Date
 ------- | ------ | ------------ | -----------------
-v0.1 | Lucas Amoêdo | Create Document | 26/03
-v0.2 | Lucas Amoêdo, Flávio, Antônio | Elaborate Use Case Diagram | 26/03
-v0.3 | Lucas Amoêdo | Elaborate logical view diagram | 26/03
-v0.4 | Antonio Carvalho | Updating user case diagram, user case brief discription | 31/03
-v0.5 | Antonio Carvalho | Updating user case diagram and adding a new use case | 31/03
-v0.6 | Leonardo Sagmeister | Add Class Diagram and links to the detailed use cases | 07/05
+v0.1 | João Paulo | Create Document | 01/06
+
 
 ## 1. Introduction
 

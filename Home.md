@@ -1,1 +1,3 @@
-Welcome to the textbased-rpg-maker wiki!
+# TextBased Rpg Maker:
+## What is this about?
+TextBased Rpg Maker is an framework ... 

@@ -1,4 +1,4 @@
-![logo](http://imgur.com/mFArJ0K)
+![logo](http://i.imgur.com/mFArJ0K.png)
 
 ### Software Development
 * [Vision]()

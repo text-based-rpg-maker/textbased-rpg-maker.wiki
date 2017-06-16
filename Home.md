@@ -6,4 +6,9 @@ This framework was designed for RPG aficionados. It helps you in the daunting ta
 
 ## Tecnologies  
 
-## Features
+## Features  
+  
+* Create and customize your own classes and races!  
+* Build your own map with various areas!  
+* Create your own cast of npc's with which to battle or interact!
+* Define the flow of the story!

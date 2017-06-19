@@ -1,6 +1,6 @@
 # TextBased Rpg Maker  
 
-This framework was designed for RPG aficionados. It helps you in the daunting task of developing your very own text based fantasy adventure. With TextBased RPG Maker, you can focus on the creative part of constructing your world and have the mechanical programming tasks to us! 
+This framework was designed for RPG aficionados. It helps you in the daunting task of developing your very own text based  adventure. With TextBased RPG Maker, you can focus on the creative part of constructing your world and developing your story, leaving technical programming tasks to us! 
 
 ## Technologies  
 
@@ -8,7 +8,6 @@ The Textbased RPG Maker has been developed with technologies such as JAVA and pa
 
 ## Features  
   
-* Create and customize your own classes and races!  
+* Create and customize your own scenarios with various outcomes!  
 * Build your own map with various areas!  
-* Create your own cast of npc's with which to battle or interact!
 * Define the flow of the story!

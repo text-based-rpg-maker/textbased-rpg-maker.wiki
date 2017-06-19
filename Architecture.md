@@ -27,8 +27,8 @@ soon...
 
 ## 4. Class Diagram
 
-![Class Diagram](http://i.imgur.com/mTnXybo.jpg)
-Full image can be found on: [Class Diagram](http://i.imgur.com/mTnXybo.jpg) 
+![Class Diagram](http://i.imgur.com/lyfqb8O.png)
+Full image can be found on: [Class Diagram](http://i.imgur.com/lyfqb8O.png) 
 
 The red areas are the hot spots of the framework and the blue ones are the freeze spots. This is an embrionary view of the framework, the entry point is the characterDirector, but the hotspots can be changed to fit the user`s choice.
 

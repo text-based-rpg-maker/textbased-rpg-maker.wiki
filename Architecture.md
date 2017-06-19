@@ -2,39 +2,37 @@
 
 Version | Author | Modification | Modification Date
 ------- | ------ | ------------ | -----------------
-v0.1 | João Paulo | Create Document | 01/06
+v0.1 | João Paulo | Documento criado | 01/06
+v0.2 | Leonardo  | Documento traduzido | 19/06
 
+## 1. Introdução  
 
-## 1. Introduction
+### 1.1 Propósito
 
-### 1.1 Purpose
+Este documento descreve a arquitetura geral do framework. Sua intenção é guiar os desenvolvedores durante a implementação do framework e situar os stakeholders quanto a arquitetura do sistema.
 
-This document describes the overall architecture of the Framework. It is intendend to guide the developers during the framework's implementation and situate any stakeholder to the system's architecture.
+### 1.2 Escopo
 
-### 1.2 Scope
+Este documento descreve o sistema Textbased RPG Maker, em um ponto de vista arquitetural. Ele demonstra os diagramas de Casos de Uso e de Classes da aplicação, assim como a Visão Lógica.
 
-This document describes text based rpg maker system, in an architectural point of view. It denotes the application's Use Cases and Class Diagrams, as well as its Logical View.
+## 2. Visão de Casos de Uco
 
-## 2. Use Case View
+logo...
 
-Following is the Use Case Diagram of the application.
+## 3. Visão Lógica
 
-soon...
+logo...
 
-## 3. Logical View
+## 4. Diagrama de Classes
 
-soon...
+![Diagrama de Classes](http://i.imgur.com/lyfqb8O.png)
+A imagem também pode ser encontrada em: [Diagrama de Classes](http://i.imgur.com/lyfqb8O.png) 
 
-## 4. Class Diagram
+As áreas vermelhas são os hot spots do framework, e os azuis são os freeze spots. Esta é uma visão embrionária do framework. O ponto de entrada é implementação de cenários (Scenario), mas os hotspots podem ser alterados para adequar-se às escolhas do usuário.
 
-![Class Diagram](http://i.imgur.com/lyfqb8O.png)
-Full image can be found on: [Class Diagram](http://i.imgur.com/lyfqb8O.png) 
+## 5. Visão de Implementação
 
-The red areas are the hot spots of the framework and the blue ones are the freeze spots. This is an embrionary view of the framework, the entry point is the characterDirector, but the hotspots can be changed to fit the user`s choice.
-
-## 5. Implementation Vision
-
-soon...
+logo...
 
 
 

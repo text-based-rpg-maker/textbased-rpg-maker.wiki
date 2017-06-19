@@ -3,3 +3,4 @@
 ### Software Development
 * [Vision]()
 * [Architecture](https://github.com/text-based-rpg-maker/textbased-rpg-maker/wiki/Architecture)
+* [Guia de instalação](https://github.com/Grupo8-Desenho2017-1/FrameworkPonto/wiki/Guia-de-instala%C3%A7%C3%A3o)

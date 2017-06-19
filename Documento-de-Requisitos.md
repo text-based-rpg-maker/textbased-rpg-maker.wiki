@@ -1,5 +1,9 @@
-# Documento de requisitos 
+## Histórico de versão
 
-## Elicitação
+Versão | Autor | Modificação | Data da modificação
+------- | ------ | ------------ | -----------------
+v0.1 | Flávio Costa | Documento criado | 18/06
 
-## Descrição dos requisitos funcionais
+## 1. Introdução
+## 2. Elicitação
+## 3. Descrição dos Requisitos Funcionais

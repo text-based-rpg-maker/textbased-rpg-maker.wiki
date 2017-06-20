@@ -1,6 +1,6 @@
-## Version History
+## Histórico de Versão
 
-Version | Author | Modification | Modification Date
+Versão | Autor | Descrição | Data da modificaçãp
 ------- | ------ | ------------ | -----------------
 v0.1 | Adailson Santos | Documento criado | 19/06
 v0.2 | Adailson Santos | Inserção de informações em tópicos | 19/06

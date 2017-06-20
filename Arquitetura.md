@@ -3,7 +3,7 @@
 Version | Author | Modification | Modification Date
 ------- | ------ | ------------ | -----------------
 v0.1 | João Paulo | Documento criado | 01/06
-v0.2 | Leonardo  | Documento traduzido | 19/06
+v0.2 | Leonardo Sagmeister | Documento traduzido | 19/06
 
 ## 1. Introdução  
 

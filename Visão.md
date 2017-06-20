@@ -11,10 +11,13 @@ A finalidade desse documento é a definição dos requisitos (em alto nível) ne
 O documento se aplica ao framework Textbased-rpg-maker, seu desenvolvimento auxiliará a criação, edição e remoção de cenários e seus atributos. Esse Framework permitirá que usuários avançados criem seus próprios jogos textbased a partir da modelagem de cenários com suas próprias características e ações, definindo direções que o amarram a outros cenários, também, com suas características próprias, até o chegar ao fim do jogo.
  
 ## 3. Perfil dos Sistemas Atuais
-O sistemas atuais encontrados fornecem uma ferramenta mais ampla, onde o usuário não precisa saber programar para criar o seu jogos, o próprio Framework oferece uma interface onde pode-se adicionar os cenários e suas informações, apesar desse beneficio isso engessa o framework. Nesse ponto que o Textbased-rpg-maker se diferencia, apesar de exigir um usuário mais avançado, que tenha conhecimento sobre programação, o framework é mais flexível.
+O sistemas atuais encontrados fornecem uma ferramenta mais ampla, onde o usuário não precisa saber programar para criar o seu jogos. Nestas ferramentas, o próprio Framework oferece uma interface na qual é possível adicionar os cenários e suas informações. Apesar desse beneficio, isso engessa o framework. É nesse ponto que o Textbased-rpg-maker se diferencia pois, apesar de exigir um usuário mais avançado, que tenha conhecimento sobre programação, o framework é mais flexível.
 
-## 4. Descrição do Problema
-## 5. Visão Geral do Projeto
+## 4. Descrição do Problema  
+O desenvolvimento de jogos vem sendo creditado como a mais nova forma de arte criada. Diversas vezes reunindo aspectos de música, pintura, literatura e fotografia, é possível argumentar que é também uma das formas de arte mais completas existentes. Assim como as demais formas de arte, a criação de jogos deve ser incentivada. Eis que surge um problema: programação. Para fins de comparação, imagine se todos os músicos fossem obrigados a de fato construir o instrumento que irão tocar. Neste caso, o número de pianistas no mundo certamente seria drasticamente reduzido. De certa forma, isto é o que acontece com o desenvolvimento de jogos. Uma única pessoa pode ter conhecimento e criatividade para desenvolver uma estória, desenhar a parte gráfica, até compor as músicas para um jogo, mas não possuir todo o conhecimento necessário para programar um. Para evitar que artistas amadores sejam perdidos e deixem de criar novas e belas obras, é necessário desenvolver formas alternativas de auxílio. Este projeto é apenas um começo, um facilitador que será capaz de reduzir a carga de artistas amadores que queiram criar suas próprias obras, porém foi executado com a esperança de ser um exemplo a ser seguido, e que outros venham depois do mesmo para dar continuidade ao trabalho de apoio à arte.
+
+## 5. Visão Geral do Projeto  
+
 ## 6. Funcionalidades do Produto
 | ID   | Nome                          |
 |------|-------------------------------|

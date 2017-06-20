@@ -11,3 +11,15 @@ O Textbased RPG Maker foi desenvolvido com tecnologias tais como JAVA e empacota
 * Criar e customizar cenários  
 * Construir um mapa original com diversas áreas
 * Definição do fluxo da estória
+
+## Integrantes
+
+| Aluno           | Github                                                 | Email                         |
+|---------------------|---------|--------------------------------------------------------|-------------------------------|
+| Adailson Santos     | [@adailson2](https://github.com/adailson2)             | adailson2@gmail.com           |
+| Antonio Carvalho    | [@antoniocoj](https://github.com/antoniocoj)           | antoniojk7@gmail.com          |
+| Flávio da Costa     | [@SkiNgK](https://github.com/SkiNgK)                   | flaviocosta12@gmail.com       |
+| João Paulo Ferreira | [@iamferreirajp](https://github.com/iamferreirajp)     | iamferreirajp@gmail.com       |
+| Leonardo Sagmeister | [@leomeister](https://github.com/leomeister)           | leomeister22@gmail.com        |
+| Lucas Amoêdo        | [@LucasAmoedo](https://github.com/LucasAmoedo)         | lucas.advc@gmail.com          |
+| Marcelo Martins     | [@oliveiraMarcelo](https://github.com/oliveiraMarcelo) | martins.oliveira.mo@gmail.com |  

@@ -14,8 +14,8 @@ O Textbased RPG Maker foi desenvolvido com tecnologias tais como JAVA e empacota
 
 ## Integrantes
 
-| Aluno           | Github                                                 | Email                         |
-|---------------------|---------|--------------------------------------------------------|-------------------------------|
+| Aluno           | Github                                    | Email                         |
+|-----------------|---------------------------------|-------------------------------|
 | Adailson Santos     | [@adailson2](https://github.com/adailson2)             | adailson2@gmail.com           |
 | Antonio Carvalho    | [@antoniocoj](https://github.com/antoniocoj)           | antoniojk7@gmail.com          |
 | Flávio da Costa     | [@SkiNgK](https://github.com/SkiNgK)                   | flaviocosta12@gmail.com       |

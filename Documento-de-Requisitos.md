@@ -2,7 +2,7 @@
 
 Versão | Autor | Modificação | Data da modificação
 ------- | ------ | ------------ | -----------------
-v0.1 | Flávio Costa | Documento criado, Introdução | 18/06
+v0.1 | Flávio Costa | Documento criado, Introdução, Elicitação | 18/06
 
 ## 1. Introdução
 Este documento demonstra os requisitos elicitados, em linguagem natural, visando os aspectos mais aparentes deste projeto com um contexto real de um _Text Based RPG_, sendo estes as funcionalidades que este framework irá oferecer ao seu utilizador.

@@ -8,7 +8,8 @@ v0.1 | Adailson Santos | Documento criado | 19/06
 O presente guia busca orientar o futuro desenvolvedor a incorporar o framework em seu desenho. Para tanto, é necessário se atentar nos requisitos de sistema para enfim realizar a rotina de instalação do framework.
 
 ## Requisitos de sistema
-Para visualizar os requisitos necessários para a instalação do framework basta acessar o link  [arquitetura](https://github.com/text-based-rpg-maker/textbased-rpg-maker/wiki/Arquitetura).
+Para a execução e instalação do framework é necessário apenas do Java Runtime Environment (JRE) instalado na máquina e alguma IDE que compile a aplicação (pode-se utilizar o ambiente Eclipse, Netbeans ou outro).
+
 ## Rotina de instalação
 [...]
 ## Licenciamento

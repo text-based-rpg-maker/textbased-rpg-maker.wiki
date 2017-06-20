@@ -23,4 +23,6 @@ O sistemas atuais encontrados fornecem uma ferramenta mais ampla, onde o usuári
 | RF09 | Criar inventário              |
 
 ## 7. Licenciamento e Instalação
+* [Licenciamento MIT](https://opensource.org/licenses/MIT)
+* [Guia de Instalação](https://github.com/text-based-rpg-maker/textbased-rpg-maker/wiki/Guia-de-instala%C3%A7%C3%A3o)
 ## 8. Documentação

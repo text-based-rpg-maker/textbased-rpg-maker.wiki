@@ -26,7 +26,7 @@ O sistemas atuais encontrados fornecem uma ferramenta mais ampla, onde o usuári
 * [Licenciamento MIT](https://opensource.org/licenses/MIT)
 * [Guia de Instalação](https://github.com/text-based-rpg-maker/textbased-rpg-maker/wiki/Guia-de-instala%C3%A7%C3%A3o)
 ## 8. Documentação
-[Guia de Instalação](https://github.com/text-based-rpg-maker/textbased-rpg-maker/wiki/Guia-de-instala%C3%A7%C3%A3o)
-[Guia de Uso](https://github.com/text-based-rpg-maker/textbased-rpg-maker/wiki/Guia-de-uso)
-[Arquitetura](https://github.com/text-based-rpg-maker/textbased-rpg-maker/wiki/Arquitetura)
-[Documento de Requisitos](https://github.com/text-based-rpg-maker/textbased-rpg-maker/wiki/Documento-de-Requisitos)
+* [Guia de Instalação](https://github.com/text-based-rpg-maker/textbased-rpg-maker/wiki/Guia-de-instala%C3%A7%C3%A3o)
+* [Guia de Uso](https://github.com/text-based-rpg-maker/textbased-rpg-maker/wiki/Guia-de-uso)
+* [Arquitetura](https://github.com/text-based-rpg-maker/textbased-rpg-maker/wiki/Arquitetura)
+* [Documento de Requisitos](https://github.com/text-based-rpg-maker/textbased-rpg-maker/wiki/Documento-de-Requisitos)

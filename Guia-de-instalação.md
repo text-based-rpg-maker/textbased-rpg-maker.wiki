@@ -11,3 +11,5 @@ O presente guia busca orientar o futuro desenvolvedor a incorporar o framework e
 
 ## Rotina de instalação
 [...]
+## Licenciamento
+[...]

@@ -12,13 +12,14 @@ Para a execução e instalação do framework é necessário apenas do Java Runt
 
 ## Rotina de instalação
  Para esta Rotina será utilizado a versão build 1.8.0_121-b13 do Java Runtime Environment (JRE), a IDE Eclipse Luna e o sistema operacional Ubuntu 16.04.
-#Passo 1
+### Passo 1
  Com o Eclipse aberto, vá na aba "File", e logo após, ir em "import...", após realizar esse passo a seguinte janela será mostrada:
 ![janela-import](https://uploaddeimagens.com.br/images/000/956/499/original/janela-import.png?1497921111)
 [Clique aqui para ver a imagem ampliada](https://uploaddeimagens.com.br/images/000/956/499/original/janela-import.png?1497921111)
-#Passo 2
 
-#Passo 3
+### Passo 2
+
+### Passo 3
 
 ## Licenciamento
 [...]

@@ -15,22 +15,18 @@ Este documento descreve a arquitetura geral do framework. Sua intenção é guia
 
 Este documento descreve o sistema Textbased RPG Maker, em um ponto de vista arquitetural. Ele demonstra os diagramas de Casos de Uso e de Classes da aplicação, assim como a Visão Lógica.
 
-## 2. Visão de Casos de Uco
+## 2. Visão Lógica
 
 logo...
 
-## 3. Visão Lógica
-
-logo...
-
-## 4. Diagrama de Classes
+## 3. Diagrama de Classes
 
 ![Diagrama de Classes](http://i.imgur.com/lyfqb8O.png)
 A imagem também pode ser encontrada em: [Diagrama de Classes](http://i.imgur.com/lyfqb8O.png) 
 
 As áreas vermelhas são os hot spots do framework, e os azuis são os freeze spots. Esta é uma visão embrionária do framework. O ponto de entrada é implementação de cenários (Scenario), mas os hotspots podem ser alterados para adequar-se às escolhas do usuário.
 
-## 5. Visão de Implementação
+## 4. Visão de Implementação
 
 logo...
 

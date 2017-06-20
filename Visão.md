@@ -1,3 +1,9 @@
+## Histórico de versão
+
+Versão | Autor | Modificação | Data da modificação
+------- | ------ | ------------ | -----------------
+v0.1 | Antonio Carvalho | Documento criado, Objetivo, Escopo, Perfil dos sistemas atuais, funcionalidades, licenciamento e instalação e documentação | 18/06
+
 ## 1. Objetivo
 A finalidade desse documento é a definição dos requisitos (em alto nível) necessários para atender ao Framework Textbased-rpg-maker, apresentando as necessidades gerais para o seu desenvolvimento, de forma a fornecer a todos envolvidos uma descrição compreensível deste.
 

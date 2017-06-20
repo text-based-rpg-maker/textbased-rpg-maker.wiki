@@ -15,7 +15,7 @@ A técnica utilizada para a elicitação de requisitos foi o **brainstorm** send
 |---|---|---|
 | RF01  | Criar cenário | O _framework_ deve permitir a adição de novos cenários  |
 | RF02  | Remover cenário  | O _framework_ deve permitir a remoção de cenários  |
-| RF03  | Editar cenário  | O _framework_ deve permitir a adição de novos cenários  |
+| RF03  | Editar cenário  | O _framework_ deve permitir a edição de novos cenários  |
 | RF04  | Vincular item ao cenário  |  O _framework_ deve permitir o vinculo de um item à um cenário |
 | RF05  | Criar item  |   O _framework_ deve permitir a adição de novos itens  |
 | RF06  | Remover item |   O _framework_ deve permitir a remoção de itens |

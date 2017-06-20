@@ -10,5 +10,17 @@ O sistemas atuais encontrados fornecem uma ferramenta mais ampla, onde o usuári
 ## 4. Descrição do Problema
 ## 5. Visão Geral do Projeto
 ## 6. Funcionalidades do Produto
+| ID   | Nome                          |
+|------|-------------------------------|
+| RF01 | Criar cenário                 |
+| RF02 | Remover cenário               |
+| RF03 | Editar cenário                |
+| RF04 | Vincular item ao cenário      |
+| RF05 | Criar item                    |
+| RF06 | Remover item                  |
+| RF07 | Editar item                   |
+| RF08 | Vincular item à um inventário |
+| RF09 | Criar inventário              |
+
 ## 7. Licenciamento e Instalação
 ## 8. Documentação

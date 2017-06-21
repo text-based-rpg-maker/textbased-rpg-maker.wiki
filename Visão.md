@@ -25,6 +25,8 @@ Este projeto é apenas um começo, um facilitador que será capaz de reduzir a c
 
 ## 5. Visão Geral do Projeto  
 
+Framework para auxílio no desenvolvimento de jogos RPG baseado em texto. Possibilitando a criação de várias estórias por meio de uma única ferramenta, que centraliza as principais funcionalidades desse tipo de jogo e dá a liberdade de criação da temática desejada.
+
 ## 6. Funcionalidades do Produto
 | ID   | Nome                          |
 |------|-------------------------------|

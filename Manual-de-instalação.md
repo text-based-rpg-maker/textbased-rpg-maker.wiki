@@ -5,7 +5,7 @@ Versão | Autor | Descrição | Data da modificação
 v0.1 | Adailson Santos | Documento criado | 19/06
 v0.2 | Adailson Santos | Inserção de informações em tópicos | 19/06
 v0.3 | Flávio Costa    | Licença | 20/06
-
+v0.4 | Adailson Santos    | Download do Framework/Introdução/Requisitos de Sistema | 21/06
 ## Introdução
 O presente manual busca orientar o futuro desenvolvedor a incorporar o _framework_ Text Based RPG Maker em seu desenho. Para tanto, é necessário se atentar nos requisitos de sistema para enfim realizar a rotina de instalação do framework. O _framework_ será empacotado na extensão .JAR, provendo então a necessidade da importação do arquivo .JAR utilizando a IDE escolhida. 
 

@@ -17,7 +17,7 @@ Este documento descreve o sistema Textbased RPG Maker, em um ponto de vista arqu
 
 ## 2. Visão Lógica
 
-logo...
+![diagrama-pacotes](https://uploaddeimagens.com.br/images/000/960/123/original/Diagrama_de_Pacote.jpg?1498155717)
 
 ## 3. Diagrama de Classes
 

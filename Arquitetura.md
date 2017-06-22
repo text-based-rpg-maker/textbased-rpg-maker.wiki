@@ -22,12 +22,14 @@ Este documento descreve o sistema Textbased RPG Maker, em um ponto de vista arqu
 O pacote "example" contém os exemplos de cenários que o futuro desenvolvedor poderá criar de acordo com seus objetivos.
 
 ## 3. Diagrama de Classes
- ### 3.1 Versão 1
+
+### 3.1 Versão 1
 ![Diagrama de Classes](http://i.imgur.com/lyfqb8O.png)
 A imagem também pode ser encontrada em: [Diagrama de Classes](http://i.imgur.com/lyfqb8O.png) 
 
 As áreas vermelhas são os hot spots do framework, e os azuis são os freeze spots. Esta é uma visão embrionária do framework. O ponto de entrada é implementação de cenários (Scenario), mas os hotspots podem ser alterados para adequar-se às escolhas do usuário.
- ### 3.2 Versão 1.1
+
+### 3.2 Versão 1.1
 logo...
 ## 4. Visão de Implementação
 

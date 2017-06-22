@@ -4,7 +4,7 @@ Version | Author | Modification | Modification Date
 ------- | ------ | ------------ | -----------------
 v0.1 | João Paulo | Documento criado | 01/06
 v0.2 | Leonardo Sagmeister | Documento traduzido | 19/06
-
+v0.3 | Adailson Santos | Diagrama de Pacotes | 22/06
 ## 1. Introdução  
 
 ### 1.1 Propósito

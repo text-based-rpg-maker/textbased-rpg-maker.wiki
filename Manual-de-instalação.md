@@ -17,8 +17,10 @@ Portanto, se deve instalar:
 * [Eclipse](http://www.eclipse.org/downloads/) (ou IDE similar)
 * [Apache Tomcat 8](https://tomcat.apache.org/download-80.cgi)
 
+## Download do Framework
+O framework pode ser baixado **aqui**, ele está em formato JAR e sua extração e utilização serão illustradas no tópico abaixo.
 ## Rotina de instalação
- Para esta Rotina será utilizado a versão build 1.8.0_121-b13 do Java Runtime Environment (JRE), a IDE Eclipse Luna e o sistema operacional Ubuntu 16.04.
+ Para esta Rotina será utilizado a versão build 1.8.0_121-b13 do Java Runtime Environment (JRE), a IDE Eclipse Luna e o sistema operacional Ubuntu 16.04 e o Apache Tomcat 8.
 ### Passo 1
  Com o Eclipse aberto, vá na aba "File", e logo após, ir em "import...", após realizar esse passo a seguinte janela será mostrada:
 ![janela-import](https://uploaddeimagens.com.br/images/000/956/499/original/janela-import.png?1497921111)

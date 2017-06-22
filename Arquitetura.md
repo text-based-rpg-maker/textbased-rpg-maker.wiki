@@ -19,6 +19,8 @@ Este documento descreve o sistema Textbased RPG Maker, em um ponto de vista arqu
 
 ![diagrama-pacotes](https://uploaddeimagens.com.br/images/000/960/123/original/Diagrama_de_Pacote.jpg?1498155717)
 
+O pacote "example" contém os exemplos de cenários que o futuro desenvolvedor poderá criar de acordo com seus objetivos.
+
 ## 3. Diagrama de Classes
 
 ![Diagrama de Classes](http://i.imgur.com/lyfqb8O.png)

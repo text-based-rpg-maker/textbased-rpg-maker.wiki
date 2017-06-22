@@ -6,11 +6,16 @@ v0.1 | Adailson Santos | Documento criado | 19/06
 v0.2 | Adailson Santos | Inserção de informações em tópicos | 19/06
 v0.3 | Flávio Costa    | Licença | 20/06
 
-## Manual de instalação do Framework Textbased RPG Maker
-O presente manual busca orientar o futuro desenvolvedor a incorporar o _framework_ em seu desenho. Para tanto, é necessário se atentar nos requisitos de sistema para enfim realizar a rotina de instalação do framework.
+## Introdução
+O presente manual busca orientar o futuro desenvolvedor a incorporar o _framework_ em seu desenho. Para tanto, é necessário se atentar nos requisitos de sistema para enfim realizar a rotina de instalação do framework. O _framework_ será empacotado na extensão .JAR, provendo então a necessidade da importação do arquivo .JAR utilizando a IDE escolhida. 
 
 ## Requisitos de sistema
-Para a execução e instalação do _framework_ é necessário apenas do Java Runtime Environment (JRE) instalado na máquina e alguma IDE que compile a aplicação (pode-se utilizar o ambiente Eclipse, Netbeans ou outro). Além disso, o _framework_ será empacotado na extensão .JAR, provendo então a necessidade da importação do arquivo .JAR utilizando a IDE escolhida. 
+Para a execução e instalação do _framework_ é necessário do Java Runtime Environment (JRE) instalado na máquina e alguma IDE que compile a aplicação (pode-se utilizar o ambiente Eclipse, Netbeans ou outro). 
+Portanto, se deve instalar:
+
+* Java Runtime Environment
+* Eclipse (ou IDE similar)
+* Apache Tomcat 8
 
 ## Rotina de instalação
  Para esta Rotina será utilizado a versão build 1.8.0_121-b13 do Java Runtime Environment (JRE), a IDE Eclipse Luna e o sistema operacional Ubuntu 16.04.

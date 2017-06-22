@@ -6,8 +6,8 @@ v0.1 | Adailson Santos | Documento criado | 19/06
 v0.2 | Adailson Santos | Inserção de informações em tópicos | 19/06
 v0.3 | Flávio Costa    | Licença | 20/06
 
-## Guia de instalação do Framework Textbased RPG Maker
-O presente guia busca orientar o futuro desenvolvedor a incorporar o _framework_ em seu desenho. Para tanto, é necessário se atentar nos requisitos de sistema para enfim realizar a rotina de instalação do framework.
+## Manual de instalação do Framework Textbased RPG Maker
+O presente manual busca orientar o futuro desenvolvedor a incorporar o _framework_ em seu desenho. Para tanto, é necessário se atentar nos requisitos de sistema para enfim realizar a rotina de instalação do framework.
 
 ## Requisitos de sistema
 Para a execução e instalação do _framework_ é necessário apenas do Java Runtime Environment (JRE) instalado na máquina e alguma IDE que compile a aplicação (pode-se utilizar o ambiente Eclipse, Netbeans ou outro). Além disso, o _framework_ será empacotado na extensão .JAR, provendo então a necessidade da importação do arquivo .JAR utilizando a IDE escolhida. 

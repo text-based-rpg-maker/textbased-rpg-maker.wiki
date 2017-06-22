@@ -1,7 +1,7 @@
 ![logo](http://i.imgur.com/mFArJ0K.png)
 
 ### Guias Úteis
-* [Guia de instalação](https://github.com/text-based-rpg-maker/textbased-rpg-maker/wiki/Guia-de-instala%C3%A7%C3%A3o)
+* [Manual de instalação](https://github.com/text-based-rpg-maker/textbased-rpg-maker/wiki/Guia-de-instala%C3%A7%C3%A3o)
 * [Guia de uso](https://github.com/text-based-rpg-maker/textbased-rpg-maker/wiki/Guia-de-uso)
 ### Artefatos
 * [Arquitetura](https://github.com/text-based-rpg-maker/textbased-rpg-maker/wiki/Arquitetura)

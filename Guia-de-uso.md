@@ -34,4 +34,4 @@ Neste framework, certas cenas podem ser trancadas de forma que, para acessá-las
 As classes de cenário possuem métodos de movimentação (northLocation, southLocation, eastLocation, westLocation). Para definir os cenários que podem ser acessados a partir destes métodos, basta instanciar o próximo cenário como retorno do método da direção correspondente.
 
 ## Finalizar o Jogo
-Para definir um cenário como fim do jogo, basta adicionar o método setEndGame da classe GamePlay ao final do método showDescription do cenário.
+Para definir um cenário como fim do jogo, basta adicionar o método setEndGame da classe GamePlay ao final do método showDescription do cenário. Desta forma, ao chegar neste cenário, o jogo será finalizado após apresentar sua descrição.

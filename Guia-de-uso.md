@@ -36,13 +36,26 @@ Item chave = new Item(1, "Chave do castelo", "Uma chave velha para o castelo.");
 ```
 
 ## Criação de Cenários
-Para criar um cenário, deve-se criar uma classe que extenda a classe abstrata Location. Esta classe, que corresponderá ao novo cenário, será criada com os seguintes métodos a serem sobrescritos:
-* showDescription;
-* northLocation;
-* southLocation;
-* eastLocation;
-* westLocation;
-* unlockingItem;  
+Para criar um cenário, deve-se criar uma classe que extenda a classe abstrata Location. 
+```
+public class Castle extends Location {
+```  
+
+Esta classe, que corresponderá ao novo cenário, será criada com os seguintes métodos a serem sobrescritos:  
+* showDescription: Neste método, deve ser inserida a descrição do cenário.
+* northLocation: Neste método é definido o cenário ao norte.
+* southLocation: Neste método é definido o cenário ao sul.
+* eastLocation: Neste método é definido o cenário ao leste.
+* westLocation: Neste método é definido o cenário ao oeste.
+* unlockingItem: Neste método deve ser especificado o item chave do cenario.
+* optionNorth: Neste método deve ser inserida uma descrição breve do cenário ao norte.
+* optionSouth: Neste método deve ser inserida uma descrição breve do cenário ao sul.
+* optionEast: Neste método deve ser inserida uma descrição breve do cenário ao leste.
+* optionWest: Neste método deve ser inserida uma descrição breve do cenário ao oeste.
+* noItemMessage: Neste método deve ser definida a mensagem a ser apresentada caso nenhum item seja encontrado no cenário.
+* cannotMove: Neste método deve ser definida a mensagem a ser apresentada caso determinado movimento não possa ser realizado.
+* movingScenario: Neste método deve ser definida a mensagem a ser apresentada durante a movimentação entre cenários.
+* endingMessage: Neste método deve ser definida a mensagem a ser apresentada durante o encerramento do jogo.
 
 O cenário inicial e seu item, caso haja, devem ser criados no método main.  
 

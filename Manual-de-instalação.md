@@ -23,21 +23,15 @@ O framework pode ser baixado **aqui**, ele está em formato JAR e sua extração
  Para esta Rotina será utilizado a versão build 1.8.0_121-b13 do Java Runtime Environment (JRE), a IDE Eclipse Luna e o sistema operacional Ubuntu 16.04 e o Apache Tomcat 8.
 ### Passo 1
  Com o Eclipse aberto, vá na aba "File", e logo após, ir em "import...", após realizar esse passo a seguinte janela será mostrada:
+
+![](http://i.imgur.com/AXGRKUR.png)
+![](http://i.imgur.com/iGjDOXW.png)
+![](http://i.imgur.com/UbYDCiO.png)
+![](http://i.imgur.com/43PjgOH.png)
+
 ![janela-import](https://uploaddeimagens.com.br/images/000/956/499/original/janela-import.png?1497921111)
 [Clique aqui para ver a imagem ampliada](https://uploaddeimagens.com.br/images/000/956/499/original/janela-import.png?1497921111)
-
-### Passo 2
-
-### Passo 3
-
-## Licenciamento
-
-The MIT License (MIT)
-
-Copyright (c) 2017 
-
-Permission is hereby granted, free of charge, to any person obtaining a copy of
-this software and associated documentation files (the "Software"), to deal in
+![](http://i.imgur.com/AXGRKUR.png)to deal in
 the Software without restriction, including without limitation the rights to
 use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
 the Software, and to permit persons to whom the Software is furnished to do so,

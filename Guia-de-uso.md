@@ -77,7 +77,6 @@ Para demais cenários, o item é adicionado quando os mesmos são instanciados. 
 
 ```
 public Location southLocation() {
-		// TODO Auto-generated method stub
 		return new Swamp(ItemCollection.getItemById(1));
 	}
 ```
@@ -97,7 +96,6 @@ As classes de cenário possuem métodos de movimentação (northLocation, southL
 
 ```
 public Location southLocation() {
-		// TODO Auto-generated method stub
 		return new Swamp(ItemCollection.getItemById(1));
 	}
 ```
@@ -105,7 +103,6 @@ Para movimentações a cenários que não possuem item, o mesmo é criado sem ne
 
 ```
 public Location southLocation() {
-		// TODO Auto-generated method stub
 		return new Swamp();
 	}
 ```

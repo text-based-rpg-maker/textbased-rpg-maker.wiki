@@ -15,6 +15,11 @@ A execução da aplicação acontece através da classe GamePlay. Para utilizar 
 ## Criação de Itens 
 Um item pode ser criado instanciando a classe Item, fornecendo como parâmetro um identificador (int), o nome do item (String) e sua descrição (String). Após criado, o item deve ser adicionado à ItemCollection. Para isto, basta acionar o método registerItem desta classe, fornecendo o novo item como parâmetro.  
 
+```
+Item chave = new Item(1, "Chave do castelo", "Uma chave velha para o castelo.");
+		ItemCollection.registerItem(chave);
+```
+
 ## Criação de Cenários
 Para criar um cenário, deve-se criar uma classe que extenda a classe abstrata Location. Esta classe, que corresponderá ao novo cenário, será criada com os seguintes métodos a serem sobrescritos:
 * showDescription;
@@ -22,7 +27,9 @@ Para criar um cenário, deve-se criar uma classe que extenda a classe abstrata L
 * southLocation;
 * eastLocation;
 * westLocation;
-* unlockingItem;
+* unlockingItem;  
+
+O cenário inicial e seu item, caso haja, devem ser criados no método main.  
 
 ## Adicionar Item a um Cenário  
 As classes de cenário possuem um construtor responsável por atrelar um item às mesmas. Para isto, basta fornecer um item como parâmetro na criação de um novo cenário.
@@ -30,8 +37,25 @@ As classes de cenário possuem um construtor responsável por atrelar um item à
 ## Bloquear um Cenário
 Neste framework, certas cenas podem ser trancadas de forma que, para acessá-las, o jogador deve primeiro encontrar um item chave. Para isto, as cenas possuem um método chamado unlockingItem. Para trancar a cena, basta especificar seu item chave neste método, por meio de seu índice na classe ItemCollection. 
 
+```
+@Override  
+	public Item unlockingItem() {  
+		return ItemCollection.getItemById(1);  
+	}
+```
+
 ## Mover-se entre cenários
 As classes de cenário possuem métodos de movimentação (northLocation, southLocation, eastLocation, westLocation). Para definir os cenários que podem ser acessados a partir destes métodos, basta instanciar o próximo cenário como retorno do método da direção correspondente.
 
 ## Finalizar o Jogo
 Para definir um cenário como fim do jogo, basta adicionar o método setEndGame da classe GamePlay ao final do método showDescription do cenário. Desta forma, ao chegar neste cenário, o jogo será finalizado após apresentar sua descrição.
+
+```
+public void showDescription() {
+		System.out.println("O Palácio da Sina");
+		System.out.println("Um luxuoso e gigantesco castelo se ergue"
+				+ "\nno horizonte. Possui torres brancas, vitrais coloridos, portas duplas"
+				+ "\nimensas e altas muralhas.");
+		GamePlay.setEndGame(true);
+	}
+```

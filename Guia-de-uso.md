@@ -68,9 +68,18 @@ public Swamp(Item item) {
 	}
 ```
 
-Para adicionar o item ao cenário, é necessário que o cenário seja instanciado da seguinte forma:
+Para adicionar o item ao cenário inicial, é necessário que o cenário seja instanciado da seguinte forma:
 ```
 Scenario scenario = new Scenario(new Swamp(chave));
+```
+
+Para demais cenários, o item é adicionado quando os mesmos são instanciados. A implementação é a seguinte:
+
+```
+public Location southLocation() {
+		// TODO Auto-generated method stub
+		return new Swamp(ItemCollection.getItemById(1));
+	}
 ```
 
 ## Bloquear um Cenário
@@ -85,6 +94,13 @@ Neste framework, certas cenas podem ser trancadas de forma que, para acessá-las
 
 ## Mover-se entre cenários
 As classes de cenário possuem métodos de movimentação (northLocation, southLocation, eastLocation, westLocation). Para definir os cenários que podem ser acessados a partir destes métodos, basta instanciar o próximo cenário como retorno do método da direção correspondente.
+
+```
+public Location southLocation() {
+		// TODO Auto-generated method stub
+		return new Swamp(ItemCollection.getItemById(1));
+	}
+```
 
 ## Finalizar o Jogo
 Para definir um cenário como fim do jogo, basta adicionar o método setEndGame da classe GamePlay ao final do método showDescription do cenário. Desta forma, ao chegar neste cenário, o jogo será finalizado após apresentar sua descrição.

@@ -8,3 +8,11 @@ v0.1 | Marcelo Martins | Documento criado | 20/06
 # Utilização do Framework
 A utilização do sistema será através da criação de classes relacionadas aos hotspots do nosso framework, sendo essas a criação de cenários e itens.
 
+## Execução
+A execução da aplicação acontece através da classe GamePlay. Para utilizar o framework, esta classe deve ser instanciada uma vez, e então, seu método setScenario deve ser acionado. Este método deve receber como parâmetro de entrada o cenário inicial desejado para o jogo em questão. Após isto, basta acionar o método startGame da classe GamePlay.
+
+## Criação de Itens
+Neste framework, certas cenas podem ser trancadas de forma que, para acessá-las, o jogador deve primeiro encontrar um item chave. Para isto, as cenas possuem um método chamado unlockingItem. Para trancar a cena, basta especificar seu item chave neste método, por meio de seu índice na classe ItemCollection.
+
+## Criação de Cenários
+

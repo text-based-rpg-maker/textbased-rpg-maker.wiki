@@ -101,6 +101,14 @@ public Location southLocation() {
 		return new Swamp(ItemCollection.getItemById(1));
 	}
 ```
+Para movimentações a cenários que não possuem item, o mesmo é criado sem nenhum parâmetro:
+
+```
+public Location southLocation() {
+		// TODO Auto-generated method stub
+		return new Swamp();
+	}
+```
 
 ## Finalizar o Jogo
 Para definir um cenário como fim do jogo, basta adicionar o método setEndGame da classe GamePlay ao final do método showDescription do cenário. Desta forma, ao chegar neste cenário, o jogo será finalizado após apresentar sua descrição.

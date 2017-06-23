@@ -1,4 +1,4 @@
-# TextBased Rpg Maker  
+# TextBased RPG Maker  
 
 O mundo dos jogos vem crescendo e atraindo cada vez mais pessoas de todas as idades. Porém, o desenvolvimento de jogos continua sendo uma atividade executada quase que exclusivamente por profissionais, dado o nível de conhecimento técnico exigido, assim como o tempo e esforço exigidos. Pensando nisso, foi criado o projeto Textbased RPG Maker. Ele foi desenvolvido visando reduzir a demanda técnica para desenvolvedores amadores, de forma que os mesmos possam aproveitar a experiência de inventar seus próprios mundos e estórias.
 

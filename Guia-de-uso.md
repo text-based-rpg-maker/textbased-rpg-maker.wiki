@@ -12,6 +12,21 @@ A utilização do sistema será através da criação de classes relacionadas ao
 ## Execução
 A execução da aplicação acontece através da classe GamePlay. Para utilizar o framework, esta classe deve ser instanciada uma vez, e então, seu método setScenario deve ser acionado. Este método deve receber como parâmetro de entrada o cenário inicial desejado para o jogo em questão. Após isto, basta acionar o método startGame da classe GamePlay.
 
+```
+public class MainClass {
+
+	public static void main(String[] args) {
+		Item chave = new Item(1, "Chave do castelo", "Uma chave velha para o castelo.");
+		ItemCollection.registerItem(chave);
+		Scenario scenario = new Scenario(new Swamp(chave));
+		GamePlay gamePlay = new GamePlay();
+		gamePlay.setScenario(scenario);
+		gamePlay.startGame();
+	}
+
+}
+```
+
 ## Criação de Itens 
 Um item pode ser criado instanciando a classe Item, fornecendo como parâmetro um identificador (int), o nome do item (String) e sua descrição (String). Após criado, o item deve ser adicionado à ItemCollection. Para isto, basta acionar o método registerItem desta classe, fornecendo o novo item como parâmetro.  
 

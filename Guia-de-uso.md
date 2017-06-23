@@ -47,7 +47,18 @@ Para criar um cenário, deve-se criar uma classe que extenda a classe abstrata L
 O cenário inicial e seu item, caso haja, devem ser criados no método main.  
 
 ## Adicionar Item a um Cenário  
-As classes de cenário possuem um construtor responsável por atrelar um item às mesmas. Para isto, basta fornecer um item como parâmetro na criação de um novo cenário.
+As classes de cenário devem possuir um construtor responsável por atrelar um item às mesmas. Para isto, basta fornecer um item como parâmetro na criação de um novo cenário.
+
+```
+public Swamp(Item item) {
+		super(item);
+	}
+```
+
+Para adicionar o item ao cenário, é necessário que o cenário seja instanciado da seguinte forma:
+```
+Scenario scenario = new Scenario(new Swamp(chave));
+```
 
 ## Bloquear um Cenário
 Neste framework, certas cenas podem ser trancadas de forma que, para acessá-las, o jogador deve primeiro encontrar um item chave. Para isto, as cenas possuem um método chamado unlockingItem. Para trancar a cena, basta especificar seu item chave neste método, por meio de seu índice na classe ItemCollection. 

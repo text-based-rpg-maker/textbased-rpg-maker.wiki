@@ -3,6 +3,7 @@
 Versão | Autor | Descrição | Data da modificação
 ------- | ------ | ------------ | -----------------
 v0.1 | Marcelo Martins | Documento criado | 20/06
+v0.2 | Leonardo Sagmeister, Lucas Amoêdo, Flávio Costa, João Paulo, Antonio Carvalho, Adailson Santos, Marcelo Martins | Execução | 22/06
 
 
 # Utilização do Framework

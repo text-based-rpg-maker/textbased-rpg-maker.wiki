@@ -22,15 +22,27 @@ O framework pode ser baixado **aqui**, ele está em formato JAR e sua extração
 ## Rotina de instalação
  Para esta Rotina será utilizado a versão build 1.8.0_121-b13 do Java Runtime Environment (JRE), a IDE Eclipse Luna e o sistema operacional Ubuntu 16.04 e o Apache Tomcat 8.
 ### Passo 1
- Com o Eclipse aberto, vá na aba "File", e logo após, ir em "import...", após realizar esse passo a seguinte janela será mostrada:
-
+Com o Eclipse aberto, vá na aba "Project", e logo após selecione "Properties" como na imagem abaixo:
 ![](http://i.imgur.com/AXGRKUR.png)
-![](http://i.imgur.com/iGjDOXW.png)
-![](http://i.imgur.com/UbYDCiO.png)
-![](http://i.imgur.com/43PjgOH.png)
+[Clique aqui para ver a imagem ampliada](http://i.imgur.com/AXGRKUR.png)
 
-![janela-import](https://uploaddeimagens.com.br/images/000/956/499/original/janela-import.png?1497921111)
-[Clique aqui para ver a imagem ampliada](https://uploaddeimagens.com.br/images/000/956/499/original/janela-import.png?1497921111)
+### Passo 2
+Na janela "Properties" selecione "Java Build Path" como na imagem:
+
+![](http://i.imgur.com/iGjDOXW.png)
+[Clique aqui para ver a imagem ampliada](http://i.imgur.com/iGjDOXW.png)
+
+### Passo 3
+Selecione o botão "Add External JARS.." como na imagem:
+
+![](http://i.imgur.com/UbYDCiO.png)
+[Clique aqui para ver a imagem ampliada](http://i.imgur.com/UbYDCiO.png)
+
+### Passo 4
+Selecione o arquivo .JAR baixado para compor o programa como na imagem:
+![](http://i.imgur.com/43PjgOH.png)
+[Clique aqui para ver a imagem ampliada](http://i.imgur.com/43PjgOH.png)
+
 ![](http://i.imgur.com/AXGRKUR.png)to deal in
 the Software without restriction, including without limitation the rights to
 use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of

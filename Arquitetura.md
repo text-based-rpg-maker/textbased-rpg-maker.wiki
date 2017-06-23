@@ -27,12 +27,15 @@ A imagem também pode ser encontrada em: [Diagrama de Classes](http://i.imgur.co
 As áreas vermelhas são os _hotspots_ do _framework_, e os azuis são os freezespots. Esta é uma visão embrionária do _framework_. O ponto de entrada é implementação de cenários (_Scenario_), mas os hotspots podem ser alterados para adequar-se às escolhas do usuário.
 
 ## 3. Visão de Implementação
-
+### 3.1 Versão 1
 ![diagrama-pacotes](https://uploaddeimagens.com.br/images/000/960/123/original/Diagrama_de_Pacote.jpg?1498155717)
 
 O pacote "example" contém os exemplos de cenários que o futuro desenvolvedor poderá criar de acordo com seus objetivos.
 
+### 3.2 Versão 2
+![diagrama-pacotes2](http://i.imgur.com/U6lNuqB.png)
 
+Novamente o pacote "example" contém os exemplos de cenários que o futuro desenvolvedor poderá criar de acordo com seus objetivos.
 
 
 

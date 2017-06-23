@@ -29,6 +29,7 @@ As áreas vermelhas são os _hotspots_ do _framework_, e os azuis são os freeze
 
 ### 2.2 Versão 2
 ![Diagrama de Classes Atual](https://uploaddeimagens.com.br/images/000/961/399/original/TBRpgClassDiagram_%281%29.jpg?1498193187)
+[Clique aqui para visualizar imagem toda](https://uploaddeimagens.com.br/images/000/961/399/original/TBRpgClassDiagram_%281%29.jpg?1498193187)
 ## 3. Visão de Implementação
 ### 3.1 Versão 1
 ![diagrama-pacotes](https://uploaddeimagens.com.br/images/000/960/123/original/Diagrama_de_Pacote.jpg?1498155717)

@@ -28,8 +28,8 @@ A imagem também pode ser encontrada em: [Diagrama de Classes](http://i.imgur.co
 As áreas vermelhas são os _hotspots_ do _framework_, e os azuis são os freezespots. Esta é uma visão embrionária do _framework_. O ponto de entrada é implementação de cenários (_Scenario_), mas os hotspots podem ser alterados para adequar-se às escolhas do usuário.
 
 ### 2.2 Versão 2
-![Diagrama de Classes Atual](https://uploaddeimagens.com.br/images/000/961/489/original/TBRpgClassDiagram.png?1498217500)
-[Clique aqui para visualizar imagem toda](https://uploaddeimagens.com.br/images/000/961/489/original/TBRpgClassDiagram.png?1498217500)
+![Diagrama de Classes Atual](https://uploaddeimagens.com.br/images/000/961/492/original/TBRpgClassDiagram_%281%29.png?1498217650)
+[Clique aqui para visualizar imagem toda](https://uploaddeimagens.com.br/images/000/961/492/original/TBRpgClassDiagram_%281%29.png?1498217650)
 ## 3. Visão de Implementação
 ### 3.1 Versão 1
 ![diagrama-pacotes](https://uploaddeimagens.com.br/images/000/960/123/original/Diagrama_de_Pacote.jpg?1498155717)
